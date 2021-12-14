@@ -17,7 +17,7 @@ int[] input = Arrays.stream(br.readLine().split("\\s+")).mapToInt(Integer::parse
 ```
 ```
 String line = br.readLine(); // to read multiple integers line
-String[] strs = line.trim().split("\\s+");
+String[] strs = line.trim().split("\\s+"); // or br.readLine().split(" ");
 for (int i = 0; i < n; i++) {
     a[i] = Integer.parseInt(strs[i]);
 }
